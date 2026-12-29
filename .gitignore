@@ -1,0 +1,19 @@
+# Simulation files
+*.vvp
+*.vcd
+*.fst
+*.out
+*.log
+
+# FPGA generated files
+.Xil/
+*.jou
+*.wdb
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+
+# Temporary files
+*.tmp
+*.bak
